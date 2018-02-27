@@ -5,8 +5,9 @@ TypeScript is a very valuable way that ariEngine uses modifications. <br/>
 TypeScript also allows the user using it to catch syntax errors and exceptions in code. <br/>
 If you choose not to use TypeScript, you also have the alternative of using normal .js files and alternative functions to find what you're looking for:
 ```javascript
-var classes = Engine.getMethodsOfClass(object);
-var super = Engine.getSuperClassOfClass(object);
+var class = Engine.getMethodsOfClass(object); 
+var sup = Engine.getSuperClassOfClass(object);
+// these are both arrays
 ```
 
 To use TypeScript, include the following at the top of your code:
