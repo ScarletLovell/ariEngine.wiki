@@ -1,8 +1,7 @@
 
-TypeScript should only be used in Visual Studio Code, unless you have IDE-TypeScript in Atom, and TypeScript only seems to half work in Atom, so if it doesn't work and you use Atom, I'm sorry. :(
+TypeScript should only be used in Visual Studio Code, unless you have IDE-TypeScript in Atom, and it only seems to half work in Atom, so if it doesn't work and you use Atom, I'm sorry. :(
 
-TypeScript is a very valuable way that ariEngine uses modifications. <br/>
-TypeScript also allows the user using it to catch syntax errors and exceptions in code. <br/>
+TypeScript is a very valuable way that ariEngine uses modifications and also allows the user using it to catch syntax errors and exceptions in code. <br/>
 If you choose not to use TypeScript, you also have the alternative of using normal .js files and alternative functions to find what you're looking for:
 ```javascript
 var class = Engine.getMethodsOfClass(object); 
