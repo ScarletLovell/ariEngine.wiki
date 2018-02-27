@@ -1,6 +1,3 @@
-# Using ariEngine Modifications
-
-___
 
 TypeScript should only be used in Visual Studio Code, unless you have IDE-TypeScript in Atom, and TypeScript only seems to half work in Atom, so if it doesn't work and you use Atom, I'm sorry. :(
 
