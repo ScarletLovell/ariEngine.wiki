@@ -45,4 +45,8 @@ texture.onHover(true /*This shows that it is being hovered*/, new Runnable(funct
     texture.setTexture(texture1);
 })).onHover(false /*This shows that it stopped being hovered*/, new Runnable(function() {
     texture.setTexture(texture0);
-}));```
+}));
+```
+
+Once done you should get a result like this: <br/>
+![image](https://dl.dropboxusercontent.com/s/z9n69znuv89tyk0/2018-02-20_18-38-24.gif)
