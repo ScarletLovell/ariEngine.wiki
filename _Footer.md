@@ -1,0 +1,1 @@
+If you're still having issues, create an [issue](https://github.com/Ashleyz4/ariEngine/issues) or please contact me at my Discord at https://discord.gg/a4bPrMf
